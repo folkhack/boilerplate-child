@@ -1,0 +1,26 @@
+{
+    "name": "folkhack/boilerplate-child",
+    "type": "wordpress-theme",
+    "description": "Child theme for the Boilerplate WordPress theme.",
+    "keywords": [
+        "boilerplate",
+        "wordpress",
+        "theme",
+        "responsive",
+        "child-theme",
+        "bootstrap-5",
+        "vite"
+    ],
+    "homepage": "https://github.com/folkhack/boilerplate-child",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "folkhack",
+            "email": "john.m.parks@gmail.com",
+            "homepage": "https://github.com/folkhack"
+        }
+    ],
+    "require": {
+        "php": ">=8.0.0"
+    }
+}

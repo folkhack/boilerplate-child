@@ -1,0 +1,9 @@
+node_modules/
+.npm/
+*.log
+
+# Sourcemaps are development artifacts.
+dist/**/*.map
+
+# dist/ is intentionally committed for WordPress/GitHub distribution.
+# Do not ignore dist/css, dist/js, or dist/font.

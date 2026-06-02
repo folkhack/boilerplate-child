@@ -1,0 +1,98 @@
+//
+//  Child theme main SASS compilation asset
+//  - Compiles the full Boilerplate parent theme stack with child overrides.
+//
+
+// Theme function/configuration assets
+// - Variables configure both theme and Bootstrap 5
+@import "parent_theme/functions";
+@import "node_modules/bootstrap/scss/functions";
+
+// Child compile-time overrides must load before parent defaults.
+@import "variables";
+
+@import "parent_theme/bootstrap/variables";
+@import "node_modules/bootstrap/scss/variables";
+@import "node_modules/bootstrap/scss/variables-dark";
+@import "node_modules/bootstrap/scss/maps";
+@import "node_modules/bootstrap/scss/mixins";
+@import "parent_theme/variables";
+
+// Icon/font stack
+// - Bootstrap Icons
+// - Open Sans
+@import "vendor/bootstrap_icons";
+@import "vendor/open_sans";
+
+// Bootstrap 5
+@import "node_modules/bootstrap/scss/utilities";
+@import "node_modules/bootstrap/scss/root";
+@import "node_modules/bootstrap/scss/reboot";
+@import "node_modules/bootstrap/scss/type";
+@import "node_modules/bootstrap/scss/images";
+@import "node_modules/bootstrap/scss/containers";
+@import "node_modules/bootstrap/scss/grid";
+@import "node_modules/bootstrap/scss/tables";
+@import "node_modules/bootstrap/scss/forms";
+@import "node_modules/bootstrap/scss/buttons";
+@import "node_modules/bootstrap/scss/transitions";
+@import "node_modules/bootstrap/scss/dropdown";
+@import "node_modules/bootstrap/scss/button-group";
+@import "node_modules/bootstrap/scss/nav";
+@import "node_modules/bootstrap/scss/navbar";
+@import "node_modules/bootstrap/scss/card";
+@import "node_modules/bootstrap/scss/accordion";
+@import "node_modules/bootstrap/scss/pagination";
+@import "node_modules/bootstrap/scss/badge";
+@import "node_modules/bootstrap/scss/alert";
+@import "node_modules/bootstrap/scss/progress";
+@import "node_modules/bootstrap/scss/list-group";
+@import "node_modules/bootstrap/scss/close";
+@import "node_modules/bootstrap/scss/toasts";
+@import "node_modules/bootstrap/scss/modal";
+@import "node_modules/bootstrap/scss/tooltip";
+@import "node_modules/bootstrap/scss/popover";
+@import "node_modules/bootstrap/scss/carousel";
+@import "node_modules/bootstrap/scss/spinners";
+@import "node_modules/bootstrap/scss/offcanvas";
+@import "node_modules/bootstrap/scss/placeholders";
+@import "node_modules/bootstrap/scss/helpers";
+@import "node_modules/bootstrap/scss/utilities/api";
+
+// Exclude breadcrumbs if using Boilerplate version
+// @import "node_modules/bootstrap/scss/breadcrumb";
+
+// Fancybox
+@import "node_modules/@fancyapps/ui/dist/fancybox/fancybox";
+
+// Parent theme systems
+@import "parent_theme/color_mode";
+@import "parent_theme/bootstrap/overrides";
+@import "parent_theme/global";
+@import "parent_theme/images";
+@import "parent_theme/media";
+@import "parent_theme/layout/typography";
+@import "parent_theme/layout/layout";
+@import "parent_theme/layout/header";
+@import "parent_theme/layout/footer";
+@import "parent_theme/layout/navbar";
+@import "parent_theme/posts/article_single";
+@import "parent_theme/posts/article_summary";
+@import "parent_theme/posts/loop";
+@import "parent_theme/posts/meta";
+@import "parent_theme/posts/tools";
+@import "parent_theme/posts/social_sharing";
+@import "parent_theme/comments/form";
+@import "parent_theme/comments/list";
+@import "parent_theme/comments/comment";
+@import "parent_theme/widgets/global";
+@import "parent_theme/widgets/tagcloud";
+@import "parent_theme/widgets/recent_posts";
+@import "parent_theme/widgets/recent_comments";
+@import "parent_theme/widgets/calendar";
+@import "parent_theme/widgets/rss";
+@import "parent_theme/wp_content";
+@import "parent_theme/print";
+
+// Child theme final overrides
+@import "child";

@@ -1,0 +1,34 @@
+{
+  "name": "boilerplate-child",
+  "version": "c-2026.2.1",
+  "description": "Child theme for the Boilerplate WordPress parent theme.",
+  "repository": "https://github.com/folkhack/boilerplate-child",
+  "main": "vite.config.mjs",
+  "dependencies": {
+    "@fancyapps/ui": "^6.1.14",
+    "@popperjs/core": "^2.11.8",
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.1",
+    "opensans-npm-webfont": "^1.0.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.5.0",
+    "cross-env": "^10.1.0",
+    "postcss": "^8.5.14",
+    "sass-embedded": "^1.100.0",
+    "sharp": "^0.34.5",
+    "svgo": "^4.0.1",
+    "terser": "^5.43.1",
+    "vite": "^8.0.12",
+    "vite-plugin-static-copy": "^4.1.0"
+  },
+  "scripts": {
+    "build": "cross-env BP_INSTALL=true vite build --mode production",
+    "build:dev": "cross-env BP_INSTALL=true BP_SOURCEMAP=true vite build --mode development",
+    "compile": "cross-env BP_INSTALL=false vite build --mode production",
+    "compile:dev": "cross-env BP_INSTALL=false BP_SOURCEMAP=true vite build --mode development",
+    "watch": "cross-env BP_INSTALL=false BP_SOURCEMAP=true BP_BEEP_ON_BUILD_ERROR=true vite build --mode development --watch"
+  },
+  "author": "folkhack",
+  "license": "ISC"
+}

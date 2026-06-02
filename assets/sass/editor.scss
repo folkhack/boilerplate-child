@@ -1,0 +1,23 @@
+//
+// WordPress editor font support
+//
+
+@import "vendor/open_sans";
+
+$bp_editor_font_family: 'Open Sans', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+
+.editor-styles-wrapper,
+.editor-styles-wrapper .wp-block,
+.editor-styles-wrapper .block-editor-block-list__layout,
+.editor-styles-wrapper input,
+.editor-styles-wrapper textarea,
+.editor-styles-wrapper select,
+.editor-styles-wrapper button {
+    font-family: $bp_editor_font_family;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+@import "editor_child";
